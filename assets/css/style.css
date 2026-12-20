@@ -7,7 +7,7 @@
 body {
   background-color: white;
   font-family: Arial, sans-serif;
-  padding: 40px;
+  padding: 40px 20px;
 }
 
 h1 {
@@ -29,7 +29,36 @@ p {
 
 
 header {
-  margin-bottom: 60px;
+  margin-bottom: 80px;
+  text-align: left;
+}
+
+.artist-info summary {
+  font-size: 20px;
+  font-weight: normal;
+  cursor: pointer;
+  list-style: none;
+}
+
+.artist-info summary::-webkit-details-marker {
+  display: none;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 60px;
+  font-size: 12px;
+}
+
+.contact a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  opacity: 0.5;
 }
 
 
@@ -39,7 +68,7 @@ header {
 
 .artwork {
   width: 100%;
-  margin-bottom: 300px;
+  margin-bottom: 350px;
 }
 
 .image-space {
@@ -69,4 +98,23 @@ header {
   display: none;
   width: 100%;
   height: auto;
+}
+.artwork.explore {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  margin-bottom: 0;
+  cursor: grab;
+  user-select: none;
+}
+.explore.dragging { cursor: grabbing; }
+.explore:focus-visible { outline: 1px solid #777; }
+.explore img {
+  /* Painted widths at 850px: Wing 665px, left panel 283px. */
+  width: 235%;
+  height: auto;
+  max-width: none;
+}
+
+.contact a[href*="instagram.com/attoiscat/"] {
+  color: red;
 }
