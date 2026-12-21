@@ -5,7 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>euiryoung kwon</title>
-  <link rel="stylesheet" href="assets/css/style.css?v=1.2">
+  <link rel="stylesheet" href="assets/series/style.css?v=3x6">
+  <link rel="stylesheet" href="assets/series/stack.css?house=1">
 </head>
 
 <body>
@@ -40,11 +41,47 @@
       <p class="caption">wing, 2026, Color and pastel on jangji, 70 × 140 cm</p>
     </div>
 
-    <div class="artwork explore" id="panorama" role="region" tabindex="0" aria-label="Cosmopolitan Baby — scroll horizontally">
-      <img src="assets/images/IMG_01721.jpg?v=1.2" alt="Cosmopolitan Baby" width="10843" height="4403" draggable="false">
+    <div class="artwork explore" id="panorama" role="region" tabindex="0" aria-label="Cosmopolitan Baby and collage series — scroll horizontally">
+      <img src="assets/series/images/IMG_01720.jpg" alt="Cosmopolitan Baby" width="2865" height="1141" draggable="false">
+      <button type="button" class="series house" id="series" aria-haspopup="dialog" aria-controls="photos" aria-label="Open 18 collage photographs">
+        <img src="assets/series/images/01.jpg" alt="Collage detail 1" draggable="false">
+        <img src="assets/series/images/02.jpg" alt="Collage detail 2" draggable="false">
+        <img src="assets/series/images/03.jpg" alt="Collage detail 3" draggable="false">
+        <img src="assets/series/images/04.jpg" alt="Collage detail 4" draggable="false">
+        <img src="assets/series/images/05.jpg" alt="Collage detail 5" draggable="false">
+        <img src="assets/series/images/06.jpg" alt="Collage detail 6" draggable="false">
+        <img src="assets/series/images/07.jpg" alt="Collage detail 7" draggable="false">
+        <img src="assets/series/images/08.jpg" alt="Collage detail 8" draggable="false">
+        <img src="assets/series/images/09.jpg" alt="Collage detail 9" draggable="false">
+        <img src="assets/series/images/10.jpg" alt="Collage detail 10" draggable="false">
+        <img src="assets/series/images/11.jpg" alt="Collage detail 11" draggable="false">
+        <img src="assets/series/images/12.jpg" alt="Collage detail 12" draggable="false">
+        <img src="assets/series/images/13.jpg" alt="Collage detail 13" draggable="false">
+        <img src="assets/series/images/14.jpg" alt="Collage detail 14" draggable="false">
+        <img src="assets/series/images/15.jpg" alt="Collage detail 15" draggable="false">
+        <img src="assets/series/images/16.jpg" alt="Collage detail 16" draggable="false">
+        <img src="assets/series/images/17.jpg" alt="Collage detail 17" draggable="false">
+        <img src="assets/series/images/18.jpg" alt="Collage detail 18" draggable="false">
+      </button>
     </div>
   </section>
 </main>
-<script src="assets/js/script.js?v=1.2"></script>
+<button type="button" class="pile" id="pile" aria-haspopup="dialog" aria-controls="photos" aria-label="Open 10 studio photographs"><img src="assets/series/stack/10.jpg" alt=""><img src="assets/series/stack/9.jpg" alt=""><img src="assets/series/stack/8.jpg" alt=""><img src="assets/series/stack/7.jpg" alt=""><img src="assets/series/stack/6.jpg" alt=""><img src="assets/series/stack/5.jpg" alt=""><img src="assets/series/stack/4.jpg" alt=""><img src="assets/series/stack/3.jpg" alt=""><img src="assets/series/stack/2.jpg" alt=""><img src="assets/series/stack/1.jpg" alt=""></button>
+<dialog id="photos" aria-label="Studio photographs">
+  <img src="assets/series/stack/1.jpg" alt="Studio photograph 1">
+  <img src="assets/series/stack/2.jpg" alt="Studio photograph 2">
+  <img src="assets/series/stack/3.jpg" alt="Studio photograph 3">
+  <img src="assets/series/stack/4.jpg" alt="Studio photograph 4">
+  <img src="assets/series/stack/5.jpg" alt="Studio photograph 5">
+  <img src="assets/series/stack/6.jpg" alt="Studio photograph 6">
+  <img src="assets/series/stack/7.jpg" alt="Studio photograph 7">
+  <img src="assets/series/stack/8.jpg" alt="Studio photograph 8">
+  <img src="assets/series/stack/9.jpg" alt="Studio photograph 9">
+  <img src="assets/series/stack/10.jpg" alt="Studio photograph 10">
+  <button type="button" class="fold" aria-label="Close photographs" autofocus>×</button>
+</dialog>
+<script src="assets/series/stack.js?house=1"></script>
+<script src="assets/series/pan.js"></script>
+<script src="assets/series/trace.js"></script>
 </body>
 </html>

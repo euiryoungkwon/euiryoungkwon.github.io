@@ -1,0 +1,43 @@
+@import url("../../assets/css/style.css");
+
+.explore {
+  display: flex;
+  align-items: center;
+}
+.explore > img { flex: none; align-self: flex-start; }
+.series {
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  flex: none;
+  align-items: center;
+  margin-left: 50%;
+  transform: translateY(15vh);
+  gap: 1px;
+}
+.series img {
+  flex: none;
+  width: clamp(106.5px, 16.5vw, 255px);
+  height: auto;
+}
+
+/* Keep the whole gallery on the document scroll surface. */
+.artwork.explore { overflow: visible; }
+html { cursor: grab; overscroll-behavior-x: none; }
+body { min-height: 100vh; }
+.series { padding-right: 20px; }
+html.panning, html.panning * { cursor: grabbing; user-select: none; }
+img { -webkit-user-drag: none; user-select: none; }
+
+.gallery { padding-bottom: 15vh; }
+
+/* Center the roof peak, eaves and three rows of walls. */
+.series img:first-child { grid-column: 3; }
+.series img:nth-child(2),
+.series img:nth-child(3n + 10) { grid-column: 2; }
+.series img:nth-child(5) { grid-column: 1; }
+
+.house img { width: clamp(68.16px, 10.56vw, 163.2px); }
+
+.series.house { transform: translateY(62vh); }
+
+#panorama:has(.house) > img { margin-left: 55vw; transform: translateX(20vw); }
